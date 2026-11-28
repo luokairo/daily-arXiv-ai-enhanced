@@ -41,7 +41,7 @@
             "elf"
           ],
           "name": "连续语言模型与语言流",
-          "paper_count": 267,
+          "paper_count": 270,
           "updated_at": "2026-11-26"
         },
         {
@@ -200,7 +200,7 @@
             "quantization"
           ],
           "name": "统一多模态模型高效化",
-          "paper_count": 163,
+          "paper_count": 164,
           "updated_at": "2026-11-26"
         }
       ],
@@ -245,7 +245,7 @@
             "long-horizon video"
           ],
           "name": "视频世界模型",
-          "paper_count": 490,
+          "paper_count": 495,
           "updated_at": "2026-11-26"
         },
         {
@@ -323,7 +323,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 94,
+          "paper_count": 100,
           "is_canonical": true
         },
         {
@@ -342,6 +342,10 @@
           ],
           "examples": [
             {
+              "id": "2611.34644",
+              "title": "Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics"
+            },
+            {
               "id": "2611.34220",
               "title": "Variation-aware Temporal Correspondence for Self-Supervised Video Representation Learning"
             },
@@ -356,15 +360,11 @@
             {
               "id": "2611.34422",
               "title": "Can Visual World Models See Force?"
-            },
-            {
-              "id": "2611.34830",
-              "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models"
             }
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 227,
+          "paper_count": 233,
           "is_canonical": true
         },
         {
@@ -425,7 +425,7 @@
           ],
           "created_at": "2026-10-30",
           "updated_at": "2026-11-26",
-          "paper_count": 11
+          "paper_count": 13
         },
         {
           "id": "interactive_physical_world",
@@ -447,7 +447,7 @@
           ],
           "created_at": "2026-11-23",
           "updated_at": "2026-11-26",
-          "paper_count": 3
+          "paper_count": 4
         }
       ],
       "scope_digest": "8d8198c16fd23692d5579e40705bee6ade67a9f9a8c639d1a4f660d15cb7ddca"
@@ -489,7 +489,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 21,
+          "paper_count": 22,
           "is_canonical": true
         },
         {
@@ -560,7 +560,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 151,
+          "paper_count": 161,
           "is_canonical": true
         },
         {
@@ -595,7 +595,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 39,
+          "paper_count": 40,
           "is_canonical": true
         },
         {
@@ -631,7 +631,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 109,
+          "paper_count": 112,
           "is_canonical": true
         },
         {
@@ -666,7 +666,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 78,
+          "paper_count": 79,
           "is_canonical": true
         },
         {
@@ -858,7 +858,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 92,
+          "paper_count": 95,
           "is_canonical": true
         },
         {
@@ -897,7 +897,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 491,
+          "paper_count": 504,
           "is_canonical": true
         },
         {
@@ -936,7 +936,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-11-26",
-          "paper_count": 56,
+          "paper_count": 59,
           "is_canonical": true
         }
       ],
