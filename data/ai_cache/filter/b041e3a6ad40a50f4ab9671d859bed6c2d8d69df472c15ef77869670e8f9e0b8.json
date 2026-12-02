@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "基于决策树与边界残差假设的VVC LFNST索引预测，属传统视频编码优化，与所列方向无关。", "reason": "VVC codec transform-index prediction via decision trees; no video representation learning, generation, world model, or multimodal contribution.", "personal_relevance_score": 3.0, "research_value_score": 5.0}}

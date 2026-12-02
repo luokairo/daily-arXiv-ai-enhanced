@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出因果流式小提琴自动记谱模型与实时乐谱跟随管线，与所列方向无关。", "reason": "Violin music transcription and score following; no video, multimodal world model, visual representation, or audio-video generation contribution.", "personal_relevance_score": 4.0, "research_value_score": 12.0}}

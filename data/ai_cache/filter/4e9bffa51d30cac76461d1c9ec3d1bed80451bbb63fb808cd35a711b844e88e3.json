@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出统一预测语音质量、情感相似度及情感属性的多任务语音评估模型，与所列方向无直接关联。", "reason": "Speech-only MOS/emotion predictor for TTS evaluation; no video, visual representation, world model, or audio-video generation contribution.", "personal_relevance_score": 6.0, "research_value_score": 18.0}}

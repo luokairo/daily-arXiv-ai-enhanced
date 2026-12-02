@@ -1,0 +1,2066 @@
+{
+  "mode": "semantic",
+  "unique_papers": 84,
+  "model_candidates": 23,
+  "candidate_quotas": {
+    "world_model": 60,
+    "video_generation": 30,
+    "multimodal_understanding_generation": 25,
+    "audio_video_generation": 20,
+    "world_model_applications": 10,
+    "video_audio_generation": 10,
+    "continuous_language_multimodal": 25,
+    "exploration": 20
+  },
+  "limits": {
+    "candidates": 200,
+    "details": 60,
+    "secondary_details": 15
+  },
+  "unreviewed": 61,
+  "awaiting_review": [],
+  "per_direction": {
+    "world_model": {
+      "routed": 2,
+      "detail_requests": 2,
+      "detailed": 1,
+      "briefs": 0,
+      "deep_reads": 0
+    },
+    "video_generation": {
+      "routed": 1,
+      "detail_requests": 1,
+      "detailed": 1,
+      "briefs": 0,
+      "deep_reads": 0
+    },
+    "multimodal_understanding_generation": {
+      "routed": 0,
+      "detail_requests": 0,
+      "detailed": 0,
+      "briefs": 0,
+      "deep_reads": 0
+    },
+    "audio_video_generation": {
+      "routed": 1,
+      "detail_requests": 1,
+      "detailed": 1,
+      "briefs": 0,
+      "deep_reads": 0
+    },
+    "world_model_applications": {
+      "routed": 0,
+      "detail_requests": 0,
+      "detailed": 0,
+      "briefs": 0,
+      "deep_reads": 0
+    },
+    "video_audio_generation": {
+      "routed": 0,
+      "detail_requests": 0,
+      "detailed": 0,
+      "briefs": 0,
+      "deep_reads": 0
+    },
+    "continuous_language_multimodal": {
+      "routed": 0,
+      "detail_requests": 0,
+      "detailed": 0,
+      "briefs": 0,
+      "deep_reads": 0
+    }
+  },
+  "fallback_requests": 0,
+  "papers": [
+    {
+      "id": "2610.03618",
+      "title": "Video-Time Priors for EEG-fNIRS Emotion Regression on Familiar Videos",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "video"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "基于视频时间先验与EEG-fNIRS融合的连续情绪回归，与所列研究方向无直接关联。",
+      "reason": "Physiological (EEG/fNIRS) emotion regression on videos; no contribution to video/multimodal world models, representation learning, generation, or unified models.",
+      "personal_relevance_score": 4.0,
+      "research_value_score": 10.0
+    },
+    {
+      "id": "2612.00002",
+      "title": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00003",
+      "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00004",
+      "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00005",
+      "title": "SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00006",
+      "title": "Lebesgue Integral-based Shape Vector Descriptors with Applications to GPS-Denied UAV Localization",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00007",
+      "title": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00011",
+      "title": "Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00012",
+      "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00013",
+      "title": "Art in Walled Gardens",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00014",
+      "title": "LinCbO for data with grades: computing the Duquenne-Guigues basis of a fuzzy formal context",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00016",
+      "title": "Construction Paths and Scoped Logical Licenses: Admissibility, Alternative Support, and Claim Identity",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "该文提出路径敏感的作用域逻辑许可框架，讨论可采纳性与主张身份，与视频/多模态表征及生成无关。",
+      "reason": "Formal logic/epistemology paper on scoped logical licenses and admissibility; no visual, video, multimodal, or generative modeling contribution.",
+      "personal_relevance_score": 3.0,
+      "research_value_score": 8.0
+    },
+    {
+      "id": "2612.00018",
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00019",
+      "title": "JML: A Large-Scale Fongbe Speech Corpus for ASR and Tonal Modeling",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00020",
+      "title": "Relational State Memory: Remembering What Relationships Become",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00021",
+      "title": "Robust Spline-based Planning for Signal Temporal Logic",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "simulation"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "基于贝塞尔样条的信号时序逻辑鲁棒轨迹规划方法，与所列方向无关。",
+      "reason": "Trajectory optimization for STL specifications via Bézier splines and MILP; no world model, learned representation, or generative modeling contribution.",
+      "personal_relevance_score": 6.0,
+      "research_value_score": 10.0
+    },
+    {
+      "id": "2612.00025",
+      "title": "Ground-Sound Normative Completion: A Model-Parametric Formalism for Normative Closure and Many-Dimensional Sensitivity",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出规范闭合的模型参数化形式化框架，与视频/多模态表征及生成研究无关。",
+      "reason": "Formal logic/AI-safety framework on normative grounding and closure; no video, multimodal world model, representation learning, or generation contribution.",
+      "personal_relevance_score": 4.0,
+      "research_value_score": 10.0
+    },
+    {
+      "id": "2612.00036",
+      "title": "PatientSpace: A multimodal graph-based latent representation framework for modeling neurodegenerative disease heterogeneity",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "autoencoder"
+        ],
+        "weak_score": 0.5,
+        "negative_domains": [
+          "clinical"
+        ],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00042",
+      "title": "Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00050",
+      "title": "KV-SLAM: Real-Time SLAM via Flexible KV Caching",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00052",
+      "title": "Which Floods Should We Label? Environment-Aware Event Selection for Data-Efficient Flood Mapping",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00054",
+      "title": "Uncertainty Quantification of Least Squares Estimator for Generalized Orthogonal Procrustes Problems",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00055",
+      "title": "Same Storm, Two Satellites: Measuring Acquisition Sensitivity in Learned Tropical Cyclone Intensity Estimates",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00063",
+      "title": "Fail-Visible Real-Time Heart Rate From Facial Video: A Backbone-Agnostic Reliability Layer, Cross-Backbone Fusion and Cross-Fitted Distillation",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "video"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出面向面部视频心率估计的可靠性层与跨骨干融合/蒸馏方法，属于生理信号测量而非生成或世界模型研究。",
+      "reason": "Remote photoplethysmography heart-rate estimation from facial video with HMM reliability flags; no contribution to video world models, generative latent representation learning, or video generation.",
+      "personal_relevance_score": 8.0,
+      "research_value_score": 22.0
+    },
+    {
+      "id": "2612.00071",
+      "title": "SDVD Fine-Tuning with One Trainable Scale per Singular Value",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00074",
+      "title": "Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00075",
+      "title": "Above the Critical Load: Maximizing Factual Recall in a Saturated Linear Associative Memory",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00077",
+      "title": "PureLoRA+: Rethinking Joint Training for Multimodal Continual Instruction Tuning",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00078",
+      "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00084",
+      "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+      "local_recall": {
+        "direction_scores": {
+          "video_generation": 7.5
+        },
+        "matched_direction_ids": [
+          "video_generation"
+        ],
+        "primary_direction_id": "video_generation",
+        "score": 7.5,
+        "evidence": {
+          "video_generation": [
+            {
+              "concept": "video_synthesis",
+              "source": "abstract",
+              "score": 5,
+              "alias": "video generation",
+              "sentence": "industrial short drama production is turning to ai video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback"
+            }
+          ]
+        },
+        "weak_signals": [
+          "video"
+        ],
+        "weak_score": 7.5,
+        "negative_domains": [],
+        "strong_evidence": true,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "relevant",
+      "selection_reason": "direction_quota:video_generation",
+      "decision": "uncertain",
+      "matched_direction_ids": [
+        "video_generation",
+        "world_model_applications"
+      ],
+      "primary_direction_id": "video_generation",
+      "brief": "提出状态驱动的多智能体短剧视频生产流水线，用显式状态与长短期记忆维持跨镜头角色、场景与镜头一致性，并在生成前校验状态转移。",
+      "reason": "Multi-agent pipeline for short-drama video production with explicit state memory and storyboard generation; it is an applied system, not a representation or world-model contribution.",
+      "personal_relevance_score": 38.0,
+      "research_value_score": 35.0,
+      "detail_requested": true,
+      "allocation_reason": "primary_selected",
+      "detail_reason": "面向短剧视频生产的可控生成流水线，核心是跨镜头状态一致性与镜头/构图控制，归视频生成的可控生成主题；无表征或世界模型创新。"
+    },
+    {
+      "id": "2612.00190",
+      "title": "Large Language and Vision-Language Models as World Models: A Survey",
+      "local_recall": {
+        "direction_scores": {
+          "world_model": 13.0,
+          "world_model_applications": 11.0
+        },
+        "matched_direction_ids": [
+          "world_model",
+          "world_model_applications"
+        ],
+        "primary_direction_id": "world_model",
+        "score": 13.0,
+        "evidence": {
+          "world_model": [
+            {
+              "concept": "visual_world_context",
+              "source": "title",
+              "score": 5,
+              "alias": "world models",
+              "context": "vision language",
+              "sentence": "large language and vision language models as world models: a survey"
+            }
+          ],
+          "world_model_applications": [
+            {
+              "concept": "world_models",
+              "source": "title",
+              "score": 8,
+              "alias": "world models",
+              "sentence": "large language and vision language models as world models: a survey"
+            },
+            {
+              "concept": "world_applications",
+              "source": "abstract",
+              "score": 3,
+              "alias": "world modeling",
+              "context": "physical",
+              "sentence": "synthesizing recent works, we conclude that although autoregressive transformers exhibit emergent topological and causal reasoning, robust physical world modeling requires moving beyond next token prediction toward hybrid architectures that integrate generative diffusion models with symbolic grounding"
+            }
+          ]
+        },
+        "weak_signals": [
+          "simulation"
+        ],
+        "weak_score": 13.0,
+        "negative_domains": [],
+        "strong_evidence": true,
+        "video_world_evidence": true
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "relevant",
+      "selection_reason": "direction_quota:world_model",
+      "decision": "relevant",
+      "matched_direction_ids": [
+        "world_model",
+        "world_model_applications"
+      ],
+      "primary_direction_id": "world_model",
+      "brief": "综述将 LLM/VLM 视为世界模型，提出理论（像素生成、潜空间预测、神经符号、自回归基础模型、混合）与应用（自动驾驶、具身机器人、交互仿真、社会智能体）双重分类体系。",
+      "reason": "Survey of LLMs/VLMs as world models with taxonomy covering pixel-space generative simulators, latent predictive architectures, and autoregressive foundation models, directly addressing multimodal world modeling.",
+      "personal_relevance_score": 82.0,
+      "research_value_score": 70.0,
+      "detail_requested": true,
+      "allocation_reason": "primary_selected",
+      "detail_reason": "综述将 LLM/VLM 视为预测状态、因果与动力学的世界模型，属多模态基础世界模型；应用分类涉及自动驾驶、具身机器人等，故同时匹配辅助应用方向。"
+    },
+    {
+      "id": "2612.00199",
+      "title": "Benchmarking Neural Networks on Formal Language Classes",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "该工作构建形式语言类基准，评测 Transformer、RNN、LSTM 的可识别能力，与视觉/视频表征及世界模型无关。",
+      "reason": "Benchmarks transformers/RNNs/LSTMs on formal language classes; no visual/video representation, world model, generation, or multimodal contribution.",
+      "personal_relevance_score": 8.0,
+      "research_value_score": 25.0
+    },
+    {
+      "id": "2612.00215",
+      "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+      "local_recall": {
+        "direction_scores": {
+          "world_model": 9.4,
+          "video_generation": 7.5,
+          "world_model_applications": 5.0
+        },
+        "matched_direction_ids": [
+          "world_model",
+          "video_generation",
+          "world_model_applications"
+        ],
+        "primary_direction_id": "world_model",
+        "score": 9.4,
+        "evidence": {
+          "world_model": [
+            {
+              "concept": "visual_world_context",
+              "source": "abstract",
+              "score": 3,
+              "alias": "world models",
+              "context": "visual",
+              "sentence": "we will release isaacwave and we hope it will serve as a testbed for research on audio visual world models"
+            }
+          ],
+          "video_generation": [
+            {
+              "concept": "generative_video_models",
+              "source": "abstract",
+              "score": 5,
+              "alias": "video diffusion",
+              "sentence": "we then train gravity by fine tuning a pretrained joint audio video diffusion model (ltx 2"
+            }
+          ],
+          "world_model_applications": [
+            {
+              "concept": "world_models",
+              "source": "abstract",
+              "score": 5,
+              "alias": "world models",
+              "sentence": "we will release isaacwave and we hope it will serve as a testbed for research on audio visual world models"
+            }
+          ]
+        },
+        "weak_signals": [
+          "video",
+          "simulation",
+          "audio visual"
+        ],
+        "weak_score": 9.4,
+        "negative_domains": [],
+        "strong_evidence": true,
+        "video_world_evidence": true
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "relevant",
+      "selection_reason": "direction_quota:world_model",
+      "decision": "relevant",
+      "matched_direction_ids": [
+        "audio_video_generation",
+        "world_model",
+        "world_model_applications",
+        "video_generation"
+      ],
+      "primary_direction_id": "audio_video_generation",
+      "brief": "提出物理一致的音视频物体移除任务，基于Isaac Sim与模态合成构建IsaacWave反事实音视频数据集，并微调联合音视频扩散模型，用视觉与音频掩码双控制分支生成新的接触及其声音。",
+      "reason": "Joint audio-video diffusion editing of object removal with physically grounded counterfactual simulation data; directly matches joint audio-video generation and world-model testbed framing.",
+      "personal_relevance_score": 82.0,
+      "research_value_score": 78.0,
+      "detail_requested": true,
+      "allocation_reason": "primary_selected",
+      "detail_reason": "核心是微调联合音视频扩散模型实现音视频同步编辑生成，属联合音视频生成；同时涉及视频物体移除编辑与物理仿真数据，故匹配视频编辑与世界模型应用。"
+    },
+    {
+      "id": "2612.00226",
+      "title": "Finite-Corpus Bias in Extrapolated Fréchet Audio Distance",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00235",
+      "title": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00242",
+      "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00250",
+      "title": "Evaluating Synthetic Datasets for Sound Event Localization Models",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "simulation"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "研究合成空间音频数据对声事件定位模型泛化的影响，与所列方向无关。",
+      "reason": "Synthetic spatial audio data for acoustic sound event localization models; no video, visual representation, world model, or audio generation contribution.",
+      "personal_relevance_score": 6.0,
+      "research_value_score": 12.0
+    },
+    {
+      "id": "2612.00254",
+      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00307",
+      "title": "Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00324",
+      "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00337",
+      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00376",
+      "title": "Trustworthy AI for Aviation Safety: Ontology-Defined Graph Learning, Cross-Dataset Reliability, and Confidence-Based Human Oversight",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00380",
+      "title": "Do LLMs Know What They Have Seen?",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00383",
+      "title": "Decision-Tree-Based LFNST Index Prediction Using Boundary-Residual Hypotheses in VVC",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "video"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "基于决策树与边界残差假设的VVC LFNST索引预测，属传统视频编码优化，与所列方向无关。",
+      "reason": "VVC codec transform-index prediction via decision trees; no video representation learning, generation, world model, or multimodal contribution.",
+      "personal_relevance_score": 3.0,
+      "research_value_score": 5.0
+    },
+    {
+      "id": "2612.00398",
+      "title": "Learning Latent Moral Endorsement",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00404",
+      "title": "AIDetx2: Lightweight and Explainable Detection of AI-Generated Text",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00434",
+      "title": "Generative-AI Transformation of Banks and Financial Institutions: A Generalised Transformation Model and Its Validation on Open Data",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0.0,
+        "negative_domains": [
+          "financial"
+        ],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00458",
+      "title": "Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00474",
+      "title": "Setting the Tone: An observational study of style cues in human--AI co-writing",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00486",
+      "title": "CogLLM: Predicting Human Reading Behavior Across Studies with Group-Level Reliability Ceilings",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00503",
+      "title": "Fact-Checking Evaluation Must be Ambiguity-Aware",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00549",
+      "title": "Recovering LoRA Adapter Weights from Log-Probabilities",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "simulation"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出从对数概率中精确恢复 LoRA 适配器参数的攻击方法，属模型安全方向，与所列研究方向无直接关联。",
+      "reason": "LoRA adapter extraction attack on LLMs via log-probabilities; no video/multimodal world model, representation learning, generation, or continuous-language contribution.",
+      "personal_relevance_score": 4.0,
+      "research_value_score": 18.0
+    },
+    {
+      "id": "2612.00550",
+      "title": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00553",
+      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出基于自回归音乐模型的多轮音乐结构交互系统，比较上下文手术、CFG插值与微调三种中断处理机制。",
+      "reason": "Multi-turn symbolic piano music generation and interruption handling; no video, visual representation, world model, or video-audio link.",
+      "personal_relevance_score": 6.0,
+      "research_value_score": 18.0
+    },
+    {
+      "id": "2612.00565",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "面向工具调用智能体的策略约束因果修复护栏，与视频/多模态世界模型及表征学习无关。",
+      "reason": "Agent tool-call guardrails and causal risk certification for multi-step plans; no video/multimodal world model, representation learning, or generation contribution.",
+      "personal_relevance_score": 4.0,
+      "research_value_score": 12.0
+    },
+    {
+      "id": "2612.00577",
+      "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00597",
+      "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00615",
+      "title": "How Scoring Choices Affect Model Comparisons in Cross-Lingual Legal Document Classification",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "研究跨语言法律文书分类中评分规则对模型比较的影响，与所列方向无关。",
+      "reason": "Cross-lingual legal document classification with LoRA and scoring/calibration analysis; no video, multimodal, representation learning, or world-model contribution.",
+      "personal_relevance_score": 4.0,
+      "research_value_score": 10.0
+    },
+    {
+      "id": "2612.00675",
+      "title": "Convolutional Dynamic Rotary Positional Encoding",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.00731",
+      "title": "Auto-BiRQ: Automatic Self-Label Selection Bilevel Random Quantization for Speech SSL",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "representation learning",
+          "self supervised"
+        ],
+        "weak_score": 2,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出双层自监督语音表征学习框架，用随机投影量化器从编码器中间层生成伪标签并联合学习标注层选择。",
+      "reason": "Speech-only self-supervised pseudo-label quantization; no visual/video representation, world model, or audio-video generation contribution despite \"representation learning\" framing.",
+      "personal_relevance_score": 12.0,
+      "research_value_score": 30.0
+    },
+    {
+      "id": "2612.00824",
+      "title": "UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "speech synthesis"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出统一预测语音质量、情感相似度及情感属性的多任务语音评估模型，与所列方向无直接关联。",
+      "reason": "Speech-only MOS/emotion predictor for TTS evaluation; no video, visual representation, world model, or audio-video generation contribution.",
+      "personal_relevance_score": 6.0,
+      "research_value_score": 18.0
+    },
+    {
+      "id": "2612.00837",
+      "title": "Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01053",
+      "title": "Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01115",
+      "title": "Do Better Syllable Boundaries Improve Pure Spoken Language Models?",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "self supervised"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "研究音节边界质量对纯语音语言模型的影响，与视觉/视频表征及世界模型方向无关。",
+      "reason": "Studies syllable boundary segmentation for text-free spoken language models built on speech SSL units; no visual/video representation, generation, or multimodal world-model contribution.",
+      "personal_relevance_score": 8.0,
+      "research_value_score": 25.0
+    },
+    {
+      "id": "2612.01279",
+      "title": "SGCT: Spherical GCN-Transformer for Acoustic Source Counting on Time series of Steered Response Functions",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01295",
+      "title": "Recall Before Glimpse: A Memory-based Device-Cloud Collaborative System for Online Video Understanding on Mobile Devices",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "video"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_weak",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出基于云端视觉 token 记忆与 DPP 帧选择的端云协同视频理解系统，降低上行带宽与延迟。",
+      "reason": "Device-cloud system for efficient online video LLM inference via token memory and frame selection; no contribution to world models, representation learning, or generation.",
+      "personal_relevance_score": 18.0,
+      "research_value_score": 25.0
+    },
+    {
+      "id": "2612.01296",
+      "title": "What Words Cannot Carry: Paralinguistic Listening Notes for On-Policy Speech Language Model Distillation",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出两阶段在线策略蒸馏方法，让语音语言模型生成副语言听记以对齐纯文本教师，提升副语言理解。",
+      "reason": "Speech language model distillation with paralinguistic notes; no video/multimodal world model, visual representation, generation, or continuous-language contribution.",
+      "personal_relevance_score": 8.0,
+      "research_value_score": 25.0
+    },
+    {
+      "id": "2612.01343",
+      "title": "BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01391",
+      "title": "EchoChat: An Intelligent Audio SoC Featuring an Ultra-Low Latency, Low-Power Keyword Spotting Accelerator",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "面向关键词识别的超低延迟低功耗音频SoC加速器，与所列研究方向无直接关联。",
+      "reason": "Hardware SoC accelerator for keyword spotting; no video/multimodal world model, representation learning, generation, or video-linked audio generation contribution.",
+      "personal_relevance_score": 3.0,
+      "research_value_score": 8.0
+    },
+    {
+      "id": "2612.01443",
+      "title": "Depth-Wise Reasoning Trajectory Alignment for Extending Large Language Models to Speech",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "irrelevant",
+      "selection_reason": "exploration_hash",
+      "decision": "uncertain",
+      "matched_direction_ids": [
+        "world_model"
+      ],
+      "primary_direction_id": "world_model",
+      "brief": "提出深度逐层推理轨迹对齐，用文本条件隐状态轨迹监督语音条件轨迹，缩小模态差距并缓解文本能力退化。",
+      "reason": "Speech LLM extension via layer-wise hidden-representation trajectory alignment; representation alignment idea may transfer to visual/video latent alignment, but no visual or video evidence.",
+      "personal_relevance_score": 30.0,
+      "research_value_score": 35.0,
+      "detail_requested": true,
+      "allocation_reason": "primary_selected",
+      "detail_reason": "论文研究将 LLM 扩展到语音模态的隐层推理轨迹对齐，属于语音语言模型训练，与视频/多模态世界模型、视频生成、统一理解生成、音视频生成、视频相关音频生成及连续语言模型均无直接关联；摘要未涉及视频、视觉表征或连续语言建模。"
+    },
+    {
+      "id": "2612.01470",
+      "title": "Speaker Separation via Audio Language Modeling",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01480",
+      "title": "DStyle: Reference-Guided Transfer of Real-World Acoustic Conditions for Robust Speech Processing",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01513",
+      "title": "STRAdi: Real-Time Violin Transcription for Score Following",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "ok",
+      "detail_status": "not_requested",
+      "selection_reason": "exploration_hash",
+      "decision": "irrelevant",
+      "matched_direction_ids": [],
+      "primary_direction_id": "",
+      "brief": "提出因果流式小提琴自动记谱模型与实时乐谱跟随管线，与所列方向无关。",
+      "reason": "Violin music transcription and score following; no video, multimodal world model, visual representation, or audio-video generation contribution.",
+      "personal_relevance_score": 4.0,
+      "research_value_score": 12.0
+    },
+    {
+      "id": "2612.01575",
+      "title": "Xing-Audio4.0-ASR Technical Report",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01594",
+      "title": "Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01613",
+      "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "autoencoder"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01638",
+      "title": "MiguMusic V1.0: Full-Song Generation and Rearrangement via Dual-Codebook Modeling and Cascaded Acoustic Refinement",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01740",
+      "title": "Query-Oriented and Reasoning-Aware Perception for Versatile Speech Understanding",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01778",
+      "title": "DLF-EEND: Dynamic Layer Fusion for End-to-End Speaker Diarization",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01804",
+      "title": "Exploring Text-to-Speech as a Data Source for Speaker Diarization",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01816",
+      "title": "Sound radiation from an unflanged circular pipe: full-range approximations, benchmarks and comparison with other radiators",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01891",
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.01910",
+      "title": "Noise Disentanglement via Cross-Reconstruction for Noise-Robust Speaker Verification",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [],
+        "weak_score": 0,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    },
+    {
+      "id": "2612.02041",
+      "title": "Auris: Indoor Sound Source Localization by Learning What the Floor Plan Leaves Out",
+      "local_recall": {
+        "direction_scores": {},
+        "matched_direction_ids": [],
+        "primary_direction_id": "",
+        "score": 0,
+        "evidence": {},
+        "weak_signals": [
+          "simulation"
+        ],
+        "weak_score": 1,
+        "negative_domains": [],
+        "strong_evidence": false,
+        "video_world_evidence": false
+      },
+      "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
+      "routing_status": "not_reviewed",
+      "detail_status": "not_requested",
+      "selection_reason": "未进入模型审阅"
+    }
+  ]
+}

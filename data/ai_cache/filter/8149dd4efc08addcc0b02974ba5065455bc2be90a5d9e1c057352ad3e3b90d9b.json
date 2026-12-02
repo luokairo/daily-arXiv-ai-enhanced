@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出基于自回归音乐模型的多轮音乐结构交互系统，比较上下文手术、CFG插值与微调三种中断处理机制。", "reason": "Multi-turn symbolic piano music generation and interruption handling; no video, visual representation, world model, or video-audio link.", "personal_relevance_score": 6.0, "research_value_score": 18.0}}

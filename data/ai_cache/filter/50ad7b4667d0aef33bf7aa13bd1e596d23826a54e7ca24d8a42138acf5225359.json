@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "基于贝塞尔样条的信号时序逻辑鲁棒轨迹规划方法，与所列方向无关。", "reason": "Trajectory optimization for STL specifications via Bézier splines and MILP; no world model, learned representation, or generative modeling contribution.", "personal_relevance_score": 6.0, "research_value_score": 10.0}}

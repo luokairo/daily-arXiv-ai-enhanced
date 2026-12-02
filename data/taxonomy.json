@@ -259,10 +259,6 @@
           ],
           "examples": [
             {
-              "id": "2611.10151",
-              "title": "WorldMind: Test-Time Scaling for Visual Spatial Reasoning through Latent World Simulation"
-            },
-            {
               "id": "2611.14440",
               "title": "UGG: Unified Generative Geometry Model"
             },
@@ -277,11 +273,15 @@
             {
               "id": "2611.38268",
               "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning"
+            },
+            {
+              "id": "2612.00190",
+              "title": "Large Language and Vision-Language Models as World Models: A Survey"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-01",
-          "paper_count": 44,
+          "updated_at": "2026-12-02",
+          "paper_count": 45,
           "is_canonical": true
         },
         {
@@ -542,10 +542,6 @@
           ],
           "examples": [
             {
-              "id": "2611.34461",
-              "title": "SceneDesigner++: A Unified 9-DoF Pose Control Framework for T2I and T2V Generation"
-            },
-            {
               "id": "2611.34680",
               "title": "Neural Rendering Compiler: Generative Video Models as Programmable Renderers"
             },
@@ -560,11 +556,15 @@
             {
               "id": "2611.34690",
               "title": "PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding"
+            },
+            {
+              "id": "2612.00084",
+              "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-11-26",
-          "paper_count": 171,
+          "updated_at": "2026-12-02",
+          "paper_count": 172,
           "is_canonical": true
         },
         {
@@ -721,10 +721,6 @@
           ],
           "examples": [
             {
-              "id": "2610.13072",
-              "title": "AV-FlowEdit: Training-Free Prompt-Driven Audio-Visual Editing with Event-Aware Spectral Trajectory Preservation"
-            },
-            {
               "id": "2610.15512",
               "title": "Structured Stateful Relational Scripts with a High-Quality Dataset for Multi-Shot Audio-Visual Video Generation"
             },
@@ -739,11 +735,15 @@
             {
               "id": "2611.38003",
               "title": "Taomate-F1: Trajectory-Aware Streaming Audio-Visual Generation from First and Last Frames"
+            },
+            {
+              "id": "2612.00215",
+              "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-01",
-          "paper_count": 18,
+          "updated_at": "2026-12-02",
+          "paper_count": 19,
           "is_canonical": true
         },
         {
@@ -991,6 +991,6 @@
       "scope_digest": "4451eb36d7e3d29acecb41b1fdc06c479a8df74e993f0dd600c26be3632f05ee"
     }
   },
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "version": 2
 }

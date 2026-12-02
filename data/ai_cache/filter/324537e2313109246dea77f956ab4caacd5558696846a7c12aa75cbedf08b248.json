@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "研究跨语言法律文书分类中评分规则对模型比较的影响，与所列方向无关。", "reason": "Cross-lingual legal document classification with LoRA and scoring/calibration analysis; no video, multimodal, representation learning, or world-model contribution.", "personal_relevance_score": 4.0, "research_value_score": 10.0}}
