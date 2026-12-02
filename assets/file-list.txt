@@ -319,6 +319,9 @@
 2026-11-26.jsonl
 2026-11-26.md
 2026-11-26_AI_enhanced_Chinese.jsonl
+2026-12-01.jsonl
+2026-12-01.md
+2026-12-01_AI_enhanced_Chinese.jsonl
 deep_reads/2026-05-27.json
 deep_reads/2026-05-27.md
 deep_reads/2026-05-28.json

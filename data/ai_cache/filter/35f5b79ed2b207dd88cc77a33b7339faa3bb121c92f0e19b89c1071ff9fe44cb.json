@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出面向长时程流式视频理解、以证据为中心的基准及免训练异步记忆框架。", "reason": "Benchmark for long-horizon streaming video understanding with memory framework; no contribution to world models, representation learning, or generation.", "personal_relevance_score": 18.0, "research_value_score": 30.0}}
