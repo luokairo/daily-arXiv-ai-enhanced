@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出语义级对应建模的跨域小样本分割网络，与视频世界模型及生成表征方向无关。", "reason": "Cross-domain few-shot segmentation via semantic-level correspondence; no video/multimodal world model, representation autoencoder, or generation contribution.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}

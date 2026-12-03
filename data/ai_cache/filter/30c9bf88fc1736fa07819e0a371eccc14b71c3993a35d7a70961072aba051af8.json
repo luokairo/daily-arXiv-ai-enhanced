@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出基于单条演示的离线策略强化学习框架，用于跨物体接触丰富操作在线自适应。", "reason": "Robot RL policy for cross-object contact-rich manipulation; no world model, representation learning, or generative modeling contribution.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}

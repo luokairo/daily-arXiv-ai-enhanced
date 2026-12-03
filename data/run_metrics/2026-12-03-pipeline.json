@@ -1,0 +1,8 @@
+{
+  "audit_type": "pipeline",
+  "target_date": "2026-12-03",
+  "recorded_at": "2026-12-03T19:10:08.395915+00:00",
+  "status": "ready",
+  "phase": "publish",
+  "retryable": true
+}

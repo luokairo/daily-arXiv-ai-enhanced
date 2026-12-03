@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出矢状面逆动力学模型，校正旁路假肢测试中的附加质量效应以更接近截肢者步态。", "reason": "Biomechanical inverse dynamics for transfemoral amputee gait with bypass sockets; no world model, video, or representation learning contribution.", "personal_relevance_score": 3.0, "research_value_score": 5.0}}
