@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出跨模型锚点共享的零样本异常检测框架，融合CLIP与DINO特征。", "reason": "Zero-shot anomaly detection with CLIP text anchors and DINO features; no video/multimodal world model, representation autoencoder, or generation contribution.", "personal_relevance_score": 12.0, "research_value_score": 20.0}}

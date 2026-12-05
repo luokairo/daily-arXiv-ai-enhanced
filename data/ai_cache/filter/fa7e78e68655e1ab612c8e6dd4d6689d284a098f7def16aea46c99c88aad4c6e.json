@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "面向芯片设计智能体的规格到物理版图评测基准，与视频/多模态世界模型及表征学习无关。", "reason": "Benchmark for AI agents on chip design workflows (RTL to layout); no video/multimodal world model, representation learning, or generation contribution.", "personal_relevance_score": 3.0, "research_value_score": 8.0}}

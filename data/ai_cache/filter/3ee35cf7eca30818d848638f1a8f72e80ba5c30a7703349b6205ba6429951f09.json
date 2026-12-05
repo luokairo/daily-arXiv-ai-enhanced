@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出面向图像到视频生成的局部化水印恢复框架，用于溯源追踪。", "reason": "Focuses on watermark recovery/provenance tracing for I2V outputs; no contribution to world models, video representation learning, or generation itself.", "personal_relevance_score": 8.0, "research_value_score": 20.0}}

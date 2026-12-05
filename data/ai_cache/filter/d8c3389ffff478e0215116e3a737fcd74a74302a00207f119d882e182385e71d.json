@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出均值回归神经受控SDE用于金融波动率预测，与视频/多模态世界模型及视觉表征学习无直接关联。", "reason": "Neural controlled SDEs for financial volatility forecasting; no video/multimodal world model, visual representation, or generation contribution.", "personal_relevance_score": 6.0, "research_value_score": 12.0}}
