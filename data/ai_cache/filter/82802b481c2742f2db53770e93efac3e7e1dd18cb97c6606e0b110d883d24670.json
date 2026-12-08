@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出免训练的去偏注意力提示压缩方法，通过负查询对比去偏与短语级扩展提升长上下文推理效率。", "reason": "Prompt/token compression for long-context LLM inference; no visual, video, world-model, or continuous-latent representation contribution.", "personal_relevance_score": 8.0, "research_value_score": 20.0}}
