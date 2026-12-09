@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出面向微博流的约束动态增量聚类方法，用于主题划分与内存有界处理。", "reason": "Constrained incremental clustering of microblog text streams; no visual/video representation, world model, generation, or multimodal learning contribution.", "personal_relevance_score": 4.0, "research_value_score": 12.0}}

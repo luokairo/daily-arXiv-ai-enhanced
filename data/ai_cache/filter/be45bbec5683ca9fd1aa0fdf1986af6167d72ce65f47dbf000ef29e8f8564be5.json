@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该论文研究宝可梦VGC双打中的行为克隆与PPO多队伍策略学习，与所列方向无关。", "reason": "Game-playing RL agent for Pokémon VGC doubles; no video/multimodal world model, representation learning, generation, or audio-video contribution.", "personal_relevance_score": 4.0, "research_value_score": 10.0}}

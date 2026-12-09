@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出免训练的流式视频理解KV缓存记忆机制，按帧组增量重算并自适应合并，降低LLM计算与首token延迟。", "reason": "Training-free streaming video QA memory with KV cache merging; no contribution to video world models, representation learning, or generation.", "personal_relevance_score": 18.0, "research_value_score": 30.0}}

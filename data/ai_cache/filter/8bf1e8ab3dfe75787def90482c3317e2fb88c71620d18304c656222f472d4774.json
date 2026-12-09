@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出前瞻驱动的长视频推理智能体，通过预测未见时段并验证来提升检索效率。", "reason": "Agentic retrieval/reasoning over long video for QA; no contribution to video world models, representation learning, or generation.", "personal_relevance_score": 18.0, "research_value_score": 30.0}}
