@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "面向分布式声学传感信号的小波域多通道降噪框架，与所列方向无关。", "reason": "Wavelet-domain denoising of distributed acoustic sensing fiber signals; no video, multimodal world model, representation learning, or generative contribution.", "personal_relevance_score": 3.0, "research_value_score": 5.0}}
