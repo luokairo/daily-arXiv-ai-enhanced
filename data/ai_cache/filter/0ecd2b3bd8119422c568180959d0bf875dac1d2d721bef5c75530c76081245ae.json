@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出以帧级3D框证据为中间监督的视频空间问答框架，结合多视图重投影一致性与思维链蒸馏。", "reason": "Video spatial QA with 3D box evidence grounding and CoT supervision; a VLM reasoning task, not world modeling, representation learning, or generation.", "personal_relevance_score": 18.0, "research_value_score": 30.0}}

@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出可复现的多相机同步采集、标定与无标记三维人体姿态重建及步态分析流程，属测量工程系统集成。", "reason": "Multi-camera capture pipeline for markerless 3D human pose and gait analysis; no world model, representation learning, or generative contribution.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}

@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出长视频帧选择器比较的判定集与精确检验方法，属评测统计方法，与表征或生成建模无关。", "reason": "Statistical evaluation methodology for long-video frame selectors; no contribution to video representation learning, world models, or generation.", "personal_relevance_score": 12.0, "research_value_score": 18.0}}
