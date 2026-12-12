@@ -41,7 +41,7 @@
             "elf"
           ],
           "name": "连续语言模型与语言流",
-          "paper_count": 280,
+          "paper_count": 283,
           "updated_at": "2026-12-11"
         },
         {
@@ -118,7 +118,7 @@
             "visual thought"
           ],
           "name": "连续多模态推理与潜空间思维",
-          "paper_count": 34,
+          "paper_count": 35,
           "updated_at": "2026-12-11"
         }
       ],
@@ -162,7 +162,7 @@
             "native multimodal"
           ],
           "name": "统一多模态模型",
-          "paper_count": 127,
+          "paper_count": 128,
           "updated_at": "2026-12-11"
         },
         {
@@ -245,7 +245,7 @@
             "long-horizon video"
           ],
           "name": "视频世界模型",
-          "paper_count": 567,
+          "paper_count": 573,
           "updated_at": "2026-12-11"
         },
         {
@@ -281,7 +281,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 60,
+          "paper_count": 61,
           "is_canonical": true
         },
         {
@@ -364,7 +364,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 290,
+          "paper_count": 293,
           "is_canonical": true
         },
         {
@@ -395,7 +395,7 @@
           ],
           "created_at": "2026-10-23",
           "updated_at": "2026-12-11",
-          "paper_count": 20
+          "paper_count": 21
         },
         {
           "id": "embodied_world_model",
@@ -485,7 +485,7 @@
           ],
           "created_at": "2026-12-03",
           "updated_at": "2026-12-11",
-          "paper_count": 7
+          "paper_count": 8
         }
       ],
       "scope_digest": "8d8198c16fd23692d5579e40705bee6ade67a9f9a8c639d1a4f660d15cb7ddca"
@@ -598,7 +598,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 215,
+          "paper_count": 221,
           "is_canonical": true
         },
         {
@@ -633,7 +633,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 49,
+          "paper_count": 51,
           "is_canonical": true
         },
         {
@@ -669,7 +669,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 141,
+          "paper_count": 144,
           "is_canonical": true
         },
         {
@@ -704,7 +704,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 91,
+          "paper_count": 92,
           "is_canonical": true
         },
         {
@@ -735,7 +735,7 @@
           ],
           "created_at": "2026-10-12",
           "updated_at": "2026-12-11",
-          "paper_count": 29
+          "paper_count": 30
         }
       ],
       "scope_digest": "01cb83a8f2e455f12dd3e8fbe2c2171ae6a3c39ef3089920dec20e09c5523a80"
@@ -896,7 +896,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 131,
+          "paper_count": 137,
           "is_canonical": true
         },
         {
@@ -935,7 +935,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 620,
+          "paper_count": 632,
           "is_canonical": true
         },
         {
@@ -974,7 +974,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 78,
+          "paper_count": 81,
           "is_canonical": true
         }
       ],
@@ -1018,7 +1018,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-11",
-          "paper_count": 15,
+          "paper_count": 16,
           "is_canonical": true
         }
       ],
