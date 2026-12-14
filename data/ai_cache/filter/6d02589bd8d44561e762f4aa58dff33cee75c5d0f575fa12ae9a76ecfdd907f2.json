@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出基于物理残差的神经算子轨迹级不确定性量化与共形校准方法。", "reason": "Physics-informed uncertainty quantification for neural operator PDE surrogates; no video/multimodal world model, representation learning, or generation contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

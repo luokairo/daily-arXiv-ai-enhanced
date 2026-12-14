@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该论文研究发动机阶次噪声的主动控制，与所列方向无关。", "reason": "Active engine-order noise control via FxLMS weight library; no video/multimodal world model, representation learning, generation, or audio-video link.", "personal_relevance_score": 3.0, "research_value_score": 5.0}}

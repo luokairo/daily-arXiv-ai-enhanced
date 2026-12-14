@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该文提出逆向学生模拟框架，检验教育对话中学生状态标签的可恢复性与可用性，属教育技术评测。", "reason": "Education tutoring evaluation of student-state labels; no video/multimodal world model, representation learning, generation, or audio contribution.", "personal_relevance_score": 5.0, "research_value_score": 10.0}}

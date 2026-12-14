@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该文研究3D分子结构的轻量Transformer VAE压缩与晶体生成，与视频/多模态世界模型、视频生成等方向无直接关联。", "reason": "Ablates molecular VAE/DiT for 3D molecule and crystal generation; no video, multimodal, or visual representation contribution.", "personal_relevance_score": 8.0, "research_value_score": 25.0}}

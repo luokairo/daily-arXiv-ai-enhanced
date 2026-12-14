@@ -9,10 +9,6 @@
           "description": "连续 embedding/latent 空间中的语言建模，包括 ELF、CoLa、扩散语言模型与 flow matching language model。",
           "examples": [
             {
-              "id": "2612.11920",
-              "title": "Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models"
-            },
-            {
               "id": "2612.13531",
               "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse"
             },
@@ -27,6 +23,10 @@
             {
               "id": "2612.16437",
               "title": "Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models"
+            },
+            {
+              "id": "2612.18366",
+              "title": "DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models"
             }
           ],
           "id": "continuous_language_flow",
@@ -41,8 +41,8 @@
             "elf"
           ],
           "name": "连续语言模型与语言流",
-          "paper_count": 286,
-          "updated_at": "2026-12-11"
+          "paper_count": 287,
+          "updated_at": "2026-12-14"
         },
         {
           "created_at": null,
@@ -215,10 +215,6 @@
           "description": "视频生成式世界模型、未来预测、长时序视频建模与动作条件视频生成。",
           "examples": [
             {
-              "id": "2607.26579",
-              "title": "ContactFlow: A video action conditioning that transfers across embodiments"
-            },
-            {
               "id": "2612.16990",
               "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models"
             },
@@ -233,6 +229,10 @@
             {
               "id": "2612.16377",
               "title": "Vfly: Learning Visual Dynamics for Drone Flight"
+            },
+            {
+              "id": "2612.18985",
+              "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform"
             }
           ],
           "id": "video_world_model",
@@ -245,8 +245,8 @@
             "long-horizon video"
           ],
           "name": "视频世界模型",
-          "paper_count": 579,
-          "updated_at": "2026-12-11"
+          "paper_count": 580,
+          "updated_at": "2026-12-14"
         },
         {
           "id": "multimodal_world_model",
@@ -259,14 +259,6 @@
           ],
           "examples": [
             {
-              "id": "2612.08637",
-              "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams"
-            },
-            {
-              "id": "2612.08155",
-              "title": "CS:WM: A Coactive Code World Model for Multi-Agent Environments"
-            },
-            {
               "id": "2612.10827",
               "title": "NFL-World: A Multimodal World Model for Understanding American Football Plays"
             },
@@ -277,11 +269,19 @@
             {
               "id": "2612.17162",
               "title": "DONK: Multiplayer World Models with Generative World State"
+            },
+            {
+              "id": "2612.18338",
+              "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models"
+            },
+            {
+              "id": "2612.18226",
+              "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-11",
-          "paper_count": 62,
+          "updated_at": "2026-12-14",
+          "paper_count": 64,
           "is_canonical": true
         },
         {
@@ -301,10 +301,6 @@
           ],
           "examples": [
             {
-              "id": "2612.05520",
-              "title": "Efficient Generative Video Compression with Causal Latent Modeling"
-            },
-            {
               "id": "2612.09643",
               "title": "DuoRAE: Bridging Semantics and Reconstruction for Image Generation"
             },
@@ -319,11 +315,15 @@
             {
               "id": "2612.15208",
               "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction"
+            },
+            {
+              "id": "2612.18040",
+              "title": "Learning Stable Visual Tokens for Predictive Robot Control"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-10",
-          "paper_count": 123,
+          "updated_at": "2026-12-14",
+          "paper_count": 124,
           "is_canonical": true
         },
         {
@@ -342,29 +342,29 @@
           ],
           "examples": [
             {
-              "id": "2612.12120",
-              "title": "Lost in the Sauce of Clutter: An Overlooked Gap in Multi-Modal Object Detection"
+              "id": "2612.18975",
+              "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2"
             },
             {
-              "id": "2612.13492",
-              "title": "MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks"
+              "id": "2612.18609",
+              "title": "Decoding JEPAs in Ultrasound Imaging"
             },
             {
-              "id": "2612.16728",
-              "title": "Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction"
+              "id": "2612.18513",
+              "title": "Stroke-JEPA: Sketching the World One Stroke at a Time"
             },
             {
-              "id": "2612.15965",
-              "title": "Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models"
+              "id": "2612.18500",
+              "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation"
             },
             {
-              "id": "2612.15938",
-              "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models"
+              "id": "2612.18840",
+              "title": "Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-11",
-          "paper_count": 296,
+          "updated_at": "2026-12-14",
+          "paper_count": 301,
           "is_canonical": true
         },
         {
@@ -433,14 +433,6 @@
           "description": "物理一致的世界模型、交互式模拟器、神经仿真器与环境动力学建模。",
           "examples": [
             {
-              "id": "2612.02942",
-              "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory"
-            },
-            {
-              "id": "2612.05986",
-              "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling"
-            },
-            {
               "id": "2612.08573",
               "title": "PhySpark: Physics-Aligned Post-Training for Video World Models"
             },
@@ -451,11 +443,19 @@
             {
               "id": "2612.13701",
               "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models"
+            },
+            {
+              "id": "2612.17885",
+              "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards"
+            },
+            {
+              "id": "2612.18259",
+              "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics"
             }
           ],
           "created_at": "2026-11-23",
-          "updated_at": "2026-12-09",
-          "paper_count": 13
+          "updated_at": "2026-12-14",
+          "paper_count": 15
         },
         {
           "id": "spatial_3d_4d_world_model",
@@ -540,10 +540,6 @@
           ],
           "examples": [
             {
-              "id": "2610.29989",
-              "title": "Looking Ahead: Modeling Future Evolution in Autoregressive Video Generation"
-            },
-            {
               "id": "2610.30861",
               "title": "Direct Forcing: A Single-Stage Training Recipe for Few-Step Autoregressive Text-to-Video Generation"
             },
@@ -558,11 +554,15 @@
             {
               "id": "2612.04334",
               "title": "Native Autoregressive Few-step Video Diffusion Model"
+            },
+            {
+              "id": "2612.18615",
+              "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-03",
-          "paper_count": 19,
+          "updated_at": "2026-12-14",
+          "paper_count": 20,
           "is_canonical": true
         },
         {
@@ -792,10 +792,6 @@
           ],
           "examples": [
             {
-              "id": "2611.33147",
-              "title": "One Take, Many Cameras: Audio-Grounded Shot Synthesis for Dialogue Re-Cinematography"
-            },
-            {
               "id": "2612.03219",
               "title": "KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation"
             },
@@ -810,11 +806,15 @@
             {
               "id": "2612.15258",
               "title": "Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video"
+            },
+            {
+              "id": "2612.18661",
+              "title": "From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-10",
-          "paper_count": 22,
+          "updated_at": "2026-12-14",
+          "paper_count": 23,
           "is_canonical": true
         },
         {
@@ -874,14 +874,6 @@
           ],
           "examples": [
             {
-              "id": "2612.16452",
-              "title": "Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations"
-            },
-            {
-              "id": "2612.16566",
-              "title": "PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery"
-            },
-            {
               "id": "2612.16958",
               "title": "PhysDuo: Learning Self and Pairwise Contact Dynamics for Compositional Multi-Object Simulation"
             },
@@ -892,11 +884,19 @@
             {
               "id": "2612.16464",
               "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning"
+            },
+            {
+              "id": "2612.18115",
+              "title": "Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning"
+            },
+            {
+              "id": "2612.18550",
+              "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-11",
-          "paper_count": 143,
+          "updated_at": "2026-12-14",
+          "paper_count": 145,
           "is_canonical": true
         },
         {
@@ -913,29 +913,29 @@
           ],
           "examples": [
             {
-              "id": "2612.16256",
-              "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior"
+              "id": "2612.18505",
+              "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients"
             },
             {
-              "id": "2612.17206",
-              "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation"
+              "id": "2612.17692",
+              "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search"
             },
             {
-              "id": "2612.16392",
-              "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback"
+              "id": "2612.18668",
+              "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
             },
             {
-              "id": "2612.17317",
-              "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids"
+              "id": "2612.17766",
+              "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies"
             },
             {
-              "id": "2612.16041",
-              "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy"
+              "id": "2612.17541",
+              "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-11",
-          "paper_count": 644,
+          "updated_at": "2026-12-14",
+          "paper_count": 659,
           "is_canonical": true
         },
         {
@@ -952,10 +952,6 @@
           ],
           "examples": [
             {
-              "id": "2612.08678",
-              "title": "Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim"
-            },
-            {
               "id": "2612.12859",
               "title": "Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting"
             },
@@ -970,11 +966,15 @@
             {
               "id": "2612.15683",
               "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions"
+            },
+            {
+              "id": "2612.18421",
+              "title": "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-11",
-          "paper_count": 84,
+          "updated_at": "2026-12-14",
+          "paper_count": 85,
           "is_canonical": true
         }
       ],
@@ -996,10 +996,6 @@
           ],
           "examples": [
             {
-              "id": "2611.40630",
-              "title": "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation"
-            },
-            {
               "id": "2612.09564",
               "title": "RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems"
             },
@@ -1014,17 +1010,21 @@
             {
               "id": "2612.16135",
               "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model"
+            },
+            {
+              "id": "2612.17710",
+              "title": "StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-11",
-          "paper_count": 17,
+          "updated_at": "2026-12-14",
+          "paper_count": 18,
           "is_canonical": true
         }
       ],
       "scope_digest": "4451eb36d7e3d29acecb41b1fdc06c479a8df74e993f0dd600c26be3632f05ee"
     }
   },
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-14",
   "version": 2
 }

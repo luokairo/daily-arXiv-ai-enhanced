@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出无需训练的输入自适应 KV 缓存预算方法 FitKV，用于长上下文 LLM 推理。", "reason": "KV cache eviction for long-context LLM inference; no video/multimodal world model, representation, generation, or continuous-language contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

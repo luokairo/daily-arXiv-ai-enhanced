@@ -1,0 +1,1 @@
+{"result": {"decision": "relevant", "matched_direction_ids": ["world_model"], "primary_direction_id": "world_model", "brief": "提出 DecJEPA 预训练框架，将 JEPA 潜空间预测与像素级重建结合，并引入频谱掩码增强，提升超声图像表征的细粒度判别力与伪影鲁棒性。", "reason": "DecJEPA 直接改进 JEPA 自监督视觉表征预训练，融合潜空间预测与像素重建，属视觉表征学习贡献。", "personal_relevance_score": 78.0, "research_value_score": 68.0}}

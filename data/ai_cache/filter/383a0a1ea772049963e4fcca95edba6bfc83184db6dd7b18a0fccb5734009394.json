@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出 MoE 混合精度量化与剪枝的统一压缩框架，属模型压缩，与所列方向无实质关联。", "reason": "MoE quantization/pruning compression for LLM efficiency; no video, world model, representation, or multimodal generation contribution.", "personal_relevance_score": 8.0, "research_value_score": 15.0}}

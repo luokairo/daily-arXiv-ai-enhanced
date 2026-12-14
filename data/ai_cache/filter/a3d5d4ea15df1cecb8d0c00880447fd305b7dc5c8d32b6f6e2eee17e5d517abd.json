@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出联邦视觉语言模型的内在偏置选择微调框架，降低通信与推理开销。", "reason": "Federated VLM fine-tuning via bias selection; no video/multimodal world model, representation learning, generation, or continuous-language contribution.", "personal_relevance_score": 12.0, "research_value_score": 18.0}}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "target_date": "2026-12-14",
+  "discovered_latest": true,
+  "date_basis": "arxiv_announcement_listing",
+  "metadata_basis": "current_available_version",
+  "retrieved_at": "2026-12-14T17:53:18.977664+00:00",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CV",
+    "cs.LG",
+    "cs.MM",
+    "cs.RO",
+    "cs.SD",
+    "eess.AS"
+  ],
+  "category_counts": {
+    "cs.AI": {
+      "count": 269,
+      "listing_urls": [
+        "https://arxiv.org/catchup/cs.AI/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 113
+    },
+    "cs.CL": {
+      "count": 112,
+      "listing_urls": [
+        "https://arxiv.org/catchup/cs.CL/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 37
+    },
+    "cs.CV": {
+      "count": 167,
+      "listing_urls": [
+        "https://arxiv.org/catchup/cs.CV/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 94
+    },
+    "cs.LG": {
+      "count": 244,
+      "listing_urls": [
+        "https://arxiv.org/catchup/cs.LG/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 117
+    },
+    "cs.MM": {
+      "count": 4,
+      "listing_urls": [
+        "https://arxiv.org/catchup/cs.MM/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 3
+    },
+    "cs.RO": {
+      "count": 90,
+      "listing_urls": [
+        "https://arxiv.org/catchup/cs.RO/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 57
+    },
+    "cs.SD": {
+      "count": 11,
+      "listing_urls": [
+        "https://arxiv.org/catchup/cs.SD/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 6
+    },
+    "eess.AS": {
+      "count": 6,
+      "listing_urls": [
+        "https://arxiv.org/catchup/eess.AS/2026-12-14?abs=True&page=1"
+      ],
+      "warnings": [],
+      "replacements_excluded": 4
+    }
+  },
+  "unique_papers": 666,
+  "metadata_reconciliations": {},
+  "raw_sha256": "19c132ca2cf4e8901d460832cdeb6d043e686a46027d23c49329d7dfeb121556"
+}

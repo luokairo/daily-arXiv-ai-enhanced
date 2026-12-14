@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "构建机器人仿真评测服务并报告通用策略基线分数，不涉及世界模型、表征或生成方法贡献。", "reason": "Benchmark harness and evaluation of a general robot policy; no world model, representation, or generation contribution.", "personal_relevance_score": 12.0, "research_value_score": 15.0}}

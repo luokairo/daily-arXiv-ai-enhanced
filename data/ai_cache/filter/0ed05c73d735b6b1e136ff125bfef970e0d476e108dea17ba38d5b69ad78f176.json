@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出面向接触丰富任务的共形预测不确定性校准方法，用于规划，不涉及世界模型或表征学习。", "reason": "Conformal prediction calibration for contact-rich robot planning; no world model, representation learning, or generative contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

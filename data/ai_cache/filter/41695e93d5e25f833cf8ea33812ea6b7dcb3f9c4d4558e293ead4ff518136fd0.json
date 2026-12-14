@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出掩码潜变量补全与语义ID构建的生成式推荐检索方法，与视频/多模态世界模型、表征学习等方向无直接关联。", "reason": "Generative recommendation with semantic-ID retrieval and trie decoding; no video, multimodal world model, or visual representation contribution.", "personal_relevance_score": 5.0, "research_value_score": 20.0}}
