@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出双查询图记忆学习框架，用原型检索实现组级图自监督表征。", "reason": "Graph self-supervised learning with prototype retrieval; no video, multimodal, visual/video representation, or generative modeling contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

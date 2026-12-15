@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出非自回归段落级手写文本识别模型，用行级查询并行解码，属OCR识别任务。", "reason": "Handwritten paragraph OCR with line-level queries; no video/multimodal world model, representation learning, generation, or continuous language contribution.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}

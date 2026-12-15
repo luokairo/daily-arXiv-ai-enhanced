@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出 ARStereo 立体匹配框架与 ARS 数据集，提升非朗伯表面零样本视差估计。", "reason": "Stereo matching with monocular depth priors and a synthetic dataset; no video/world-model, generative latent, or representation-learning contribution.", "personal_relevance_score": 12.0, "research_value_score": 30.0}}

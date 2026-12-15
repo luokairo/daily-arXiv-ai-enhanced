@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出以人物为中心、解耦定位与交互推理的开放词汇人-物交互检测框架，属检测任务。", "reason": "Open-vocabulary HOI detection with CLIP-aligned verb/object embeddings; DINOv3 used only as a feature tool, no representation or world-model contribution.", "personal_relevance_score": 12.0, "research_value_score": 25.0}}

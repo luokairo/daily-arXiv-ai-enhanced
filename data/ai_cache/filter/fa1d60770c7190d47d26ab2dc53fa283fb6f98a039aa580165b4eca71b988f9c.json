@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出临床患者世界模型与混合对照设计，用于肿瘤试验虚拟对照组与风险比估计。", "reason": "Clinical trial patient simulation and hazard-ratio estimation; no video/multimodal world model, representation learning, or generation contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

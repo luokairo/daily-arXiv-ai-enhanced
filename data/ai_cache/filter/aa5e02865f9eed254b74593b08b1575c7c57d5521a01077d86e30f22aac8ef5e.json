@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该论文刻画RL后训练的系统开销与成本预测，不涉及视频/多模态世界模型、表征学习或生成建模。", "reason": "Systems-cost profiling of RL post-training (PPO/GRPO/DAPO schedules); no world model, representation, generation, or multimodal contribution.", "personal_relevance_score": 8.0, "research_value_score": 15.0}}

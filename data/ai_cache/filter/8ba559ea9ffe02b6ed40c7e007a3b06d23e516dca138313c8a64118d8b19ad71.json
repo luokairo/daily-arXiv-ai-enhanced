@@ -1,0 +1,1 @@
+{"result": {"decision": "relevant", "matched_direction_ids": ["world_model", "video_generation"], "primary_direction_id": "world_model", "brief": "提出用扩散解码器替换KL-VAE解码器的视觉tokenizer，并设计步数感知LPIPS与视觉基础模型对齐损失来结构化潜空间，提升重建保真度。", "reason": "视觉tokenizer与潜空间表征的直接贡献，含表征对齐损失，属RAE/生成潜空间与视觉表征学习；图像tokenizer亦服务视频生成。", "personal_relevance_score": 88.0, "research_value_score": 78.0}}

@@ -1,0 +1,1 @@
+{"result": {"decision": "relevant", "matched_direction_ids": ["video_generation"], "primary_direction_id": "video_generation", "brief": "KwaiMuse 提出面向电商的视频生成框架，含数据管线、Skill 提示扩展、多参考图/关键帧监督微调、专用奖励与少步联合训练，并构建 E-ComVideoBench 评测基准。", "reason": "电商视频生成框架，含数据管线、Skill 提示、多参考监督微调、专用奖励与少步联合训练及评测基准，直接服务视频生成。", "personal_relevance_score": 78.0, "research_value_score": 62.0}}

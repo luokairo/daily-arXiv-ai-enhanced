@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出RG-DINO，利用视觉先验与因果验证纠正噪声指代表达和框标注，提升视觉定位鲁棒性。", "reason": "Robust referring-expression grounding with noisy labels; no world model, video generation, unified generation, or representation-learning contribution.", "personal_relevance_score": 12.0, "research_value_score": 30.0}}
