@@ -41,7 +41,7 @@
             "elf"
           ],
           "name": "连续语言模型与语言流",
-          "paper_count": 289,
+          "paper_count": 291,
           "updated_at": "2026-12-16"
         },
         {
@@ -118,7 +118,7 @@
             "visual thought"
           ],
           "name": "连续多模态推理与潜空间思维",
-          "paper_count": 37,
+          "paper_count": 38,
           "updated_at": "2026-12-16"
         }
       ],
@@ -162,7 +162,7 @@
             "native multimodal"
           ],
           "name": "统一多模态模型",
-          "paper_count": 134,
+          "paper_count": 137,
           "updated_at": "2026-12-16"
         },
         {
@@ -200,7 +200,7 @@
             "quantization"
           ],
           "name": "统一多模态模型高效化",
-          "paper_count": 167,
+          "paper_count": 168,
           "updated_at": "2026-12-16"
         }
       ],
@@ -245,7 +245,7 @@
             "long-horizon video"
           ],
           "name": "视频世界模型",
-          "paper_count": 587,
+          "paper_count": 590,
           "updated_at": "2026-12-16"
         },
         {
@@ -281,7 +281,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 66,
+          "paper_count": 67,
           "is_canonical": true
         },
         {
@@ -323,7 +323,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 132,
+          "paper_count": 136,
           "is_canonical": true
         },
         {
@@ -364,7 +364,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 314,
+          "paper_count": 322,
           "is_canonical": true
         },
         {
@@ -395,7 +395,7 @@
           ],
           "created_at": "2026-10-23",
           "updated_at": "2026-12-16",
-          "paper_count": 23
+          "paper_count": 24
         },
         {
           "id": "embodied_world_model",
@@ -425,7 +425,7 @@
           ],
           "created_at": "2026-10-30",
           "updated_at": "2026-12-16",
-          "paper_count": 22
+          "paper_count": 23
         },
         {
           "id": "interactive_physical_world",
@@ -455,7 +455,7 @@
           ],
           "created_at": "2026-11-23",
           "updated_at": "2026-12-16",
-          "paper_count": 20
+          "paper_count": 22
         },
         {
           "id": "spatial_3d_4d_world_model",
@@ -527,7 +527,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 30,
+          "paper_count": 32,
           "is_canonical": true
         },
         {
@@ -598,7 +598,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 234,
+          "paper_count": 237,
           "is_canonical": true
         },
         {
@@ -633,7 +633,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 56,
+          "paper_count": 57,
           "is_canonical": true
         },
         {
@@ -646,10 +646,6 @@
             "video distillation"
           ],
           "examples": [
-            {
-              "id": "2612.16412",
-              "title": "Generation Has Its Place: Coordinating Regional Refinement and Generation for Scalable Video Streaming"
-            },
             {
               "id": "2612.21869",
               "title": "RACE: Refresh-Anchored Cache for Diffusion Acceleration"
@@ -665,11 +661,15 @@
             {
               "id": "2612.22465",
               "title": "StreamPart: Fine-Grained and Dynamic Pipeline Partitioning for Multi-GPU Streaming Video Diffusion"
+            },
+            {
+              "id": "2612.24557",
+              "title": "GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling"
             }
           ],
           "created_at": null,
-          "updated_at": "2026-12-15",
-          "paper_count": 151,
+          "updated_at": "2026-12-16",
+          "paper_count": 152,
           "is_canonical": true
         },
         {
@@ -704,7 +704,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 95,
+          "paper_count": 96,
           "is_canonical": true
         },
         {
@@ -777,7 +777,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 22,
+          "paper_count": 23,
           "is_canonical": true
         },
         {
@@ -850,7 +850,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 18,
+          "paper_count": 20,
           "is_canonical": true
         }
       ],
@@ -896,7 +896,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 151,
+          "paper_count": 153,
           "is_canonical": true
         },
         {
@@ -935,7 +935,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 689,
+          "paper_count": 706,
           "is_canonical": true
         },
         {
@@ -974,7 +974,7 @@
           ],
           "created_at": null,
           "updated_at": "2026-12-16",
-          "paper_count": 88,
+          "paper_count": 90,
           "is_canonical": true
         }
       ],

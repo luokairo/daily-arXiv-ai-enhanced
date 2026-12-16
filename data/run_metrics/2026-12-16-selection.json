@@ -30,7 +30,7 @@
     "video_generation": {
       "routed": 9,
       "detail_requests": 8,
-      "detailed": 7,
+      "detailed": 8,
       "briefs": 1,
       "deep_reads": 0
     },
@@ -14143,7 +14143,7 @@
       },
       "local_rules_hash": "b49c45490216d253472034e1799d3b95d3774d76278f4ee35e20f5e5f8797f1d",
       "routing_status": "ok",
-      "detail_status": "failed",
+      "detail_status": "relevant",
       "selection_reason": "direction_quota:video_generation",
       "decision": "relevant",
       "matched_direction_ids": [
@@ -14156,7 +14156,7 @@
       "research_value_score": 68.0,
       "detail_requested": true,
       "allocation_reason": "primary_selected",
-      "detail_reason": ""
+      "detail_reason": "论文提出基于扩散的连续时空视频超分框架，核心贡献是高效扩散推理与内容自适应高斯潜表征解码，直接服务于视频生成/恢复的效率与表征，故归 video_generation 下的 video_generation_efficiency；不涉及世界模型或自监督视觉表征学习。"
     },
     {
       "id": "2612.24559",
