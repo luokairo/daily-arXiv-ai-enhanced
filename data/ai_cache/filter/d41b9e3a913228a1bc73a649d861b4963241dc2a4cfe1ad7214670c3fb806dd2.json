@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出无传感器隐式驱动模型以改进机械臂力矩控制与轨迹跟踪。", "reason": "Main contribution is robot torque control and actuation modeling, not world modeling, representation learning, or generation; no transfer to listed interests.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}

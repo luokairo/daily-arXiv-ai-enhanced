@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出面向印度语言的紧凑文本编码器与分词器，属纯文本语言模型效率工作。", "reason": "Compact text encoder for Indian languages; no visual/video representation, world model, generation, or continuous-language contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

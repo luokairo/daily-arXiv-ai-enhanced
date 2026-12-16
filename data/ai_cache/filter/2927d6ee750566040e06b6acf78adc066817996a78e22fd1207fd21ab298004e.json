@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "构建光伏遥感多光谱视觉语言评测基准，属领域评测数据集，非目标方向贡献。", "reason": "A remote-sensing VLM benchmark for photovoltaic assessment; no world model, representation, generation, or unified model contribution.", "personal_relevance_score": 8.0, "research_value_score": 15.0}}

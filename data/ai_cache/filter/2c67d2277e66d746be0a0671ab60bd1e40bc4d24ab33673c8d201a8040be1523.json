@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出超图少样本学习的顶点-超边关联风险诊断与条件传播框架，属图学习，与视频/多模态世界模型等方向无直接关联。", "reason": "Hypergraph few-shot learning with incidence-level risk propagation; no video, multimodal, generative latent, or world-model contribution.", "personal_relevance_score": 5.0, "research_value_score": 20.0}}

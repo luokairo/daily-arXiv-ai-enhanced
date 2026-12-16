@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出免训练的无人机-卫星跨视角检索框架，利用冻结DINO patch token做稠密匹配，属检索应用而非表征学习贡献。", "reason": "Training-free UAV-satellite retrieval using frozen DINO tokens as a tool; no representation, world-model, or generation contribution.", "personal_relevance_score": 12.0, "research_value_score": 18.0}}

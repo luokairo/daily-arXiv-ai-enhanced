@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "基于5G RSRP的无线信道图表化，与视频/多模态世界模型及生成方向无实质关联。", "reason": "Wireless channel charting from 5G RSRP logs; no video, multimodal, generative, or visual representation contribution.", "personal_relevance_score": 5.0, "research_value_score": 20.0}}
