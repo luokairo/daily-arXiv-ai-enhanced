@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出基于最优传输的多变量时间序列预测框架，与视频/多模态世界模型、生成及连续语言方向无直接关联。", "reason": "Pure multivariate time-series forecasting with optimal transport; no video, multimodal, visual representation, or generative modeling contribution.", "personal_relevance_score": 8.0, "research_value_score": 25.0}}

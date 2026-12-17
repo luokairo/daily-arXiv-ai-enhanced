@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该论文研究抑郁症额叶EEG生物标志物与跨数据集复现，不涉及视频/多模态世界模型、表征学习或生成建模。", "reason": "Frontal EEG biomarker replication for depression; no video/multimodal world model, representation learning, or generation contribution.", "personal_relevance_score": 3.0, "research_value_score": 8.0}}

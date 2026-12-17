@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "AMPLIFIED 是机器人规划与可验证执行的模块化工具链，不涉及世界模型、表征学习或生成建模。", "reason": "Modular robotics planning/execution toolchain with antipoaching demo; no world modeling, learned dynamics, or representation contribution.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}

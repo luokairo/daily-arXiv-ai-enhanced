@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出基于LLM智能体的无人机仿真测试工作流架构，不涉及世界模型、表征学习或生成建模。", "reason": "LLM-agent software-engineering workflow for drone simulation testing; no world model, representation learning, or generative modeling contribution.", "personal_relevance_score": 8.0, "research_value_score": 15.0}}

@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该论文研究VLM自适应分辨率路由与错误检测的评测，不涉及世界模型、表征学习或生成建模。", "reason": "Evaluates adaptive-resolution routing and error detection in VLMs; no world model, representation learning, or generation contribution.", "personal_relevance_score": 12.0, "research_value_score": 30.0}}

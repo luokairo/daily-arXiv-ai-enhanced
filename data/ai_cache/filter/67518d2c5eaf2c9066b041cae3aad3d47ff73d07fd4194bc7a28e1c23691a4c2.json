@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该工作用LLM编码智能体闭环迭代航天任务轨迹设计，属工程优化自动化，不涉及视频/多模态世界模型、表征学习或生成。", "reason": "LLM coding agent automates spacecraft trajectory design loops; no world model, representation learning, or generative video contribution.", "personal_relevance_score": 8.0, "research_value_score": 15.0}}

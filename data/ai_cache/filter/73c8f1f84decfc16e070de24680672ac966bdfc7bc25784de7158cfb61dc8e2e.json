@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "研究小型语言模型在bAbI任务上的捷径学习与辅助任务，不涉及视觉/视频表征、生成潜空间或统一多模态模型。", "reason": "Small text-only LM shortcut-learning study on bAbI; no visual/video representation, latent, or multimodal contribution.", "personal_relevance_score": 8.0, "research_value_score": 15.0}}

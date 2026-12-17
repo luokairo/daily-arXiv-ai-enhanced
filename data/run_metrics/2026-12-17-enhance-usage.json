@@ -1,0 +1,18 @@
+{
+  "filter": {
+    "calls": 79,
+    "cache_hits": 0,
+    "failures": 0,
+    "input_tokens": 192731,
+    "output_tokens": 16271,
+    "unknown_usage": 0
+  },
+  "detail": {
+    "calls": 52,
+    "cache_hits": 0,
+    "failures": 0,
+    "input_tokens": 196719,
+    "output_tokens": 29734,
+    "unknown_usage": 0
+  }
+}

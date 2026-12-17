@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出基于SIFT/KLT几何特征与XGBoost的立体视觉位移预测导航框架。", "reason": "Classical SIFT/KLT features plus XGBoost for vehicle displacement estimation; no learned representation, world model, or generation contribution.", "personal_relevance_score": 12.0, "research_value_score": 15.0}}

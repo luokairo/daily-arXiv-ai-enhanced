@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出面向长视频VQA的分段帧筛选框架，属视频理解推理效率，非表征或生成贡献。", "reason": "Frame-selection plug-in for long-form VQA; no representation, world-model, or generation contribution, and generic VLM reasoning is excluded.", "personal_relevance_score": 18.0, "research_value_score": 30.0}}
