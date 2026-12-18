@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出端到端视频剪辑智能体评测基准，覆盖剪辑规划、工具调用与成片渲染。", "reason": "Benchmark for video-editing agents; no world model, representation, generation model, or unified understanding-generation contribution.", "personal_relevance_score": 18.0, "research_value_score": 30.0}}

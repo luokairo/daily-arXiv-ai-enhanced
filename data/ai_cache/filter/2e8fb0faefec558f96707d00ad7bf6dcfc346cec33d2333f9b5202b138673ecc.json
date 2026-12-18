@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "研究多智能体辩论中的对抗捕获与图拓扑安全规则，不涉及视频/多模态世界模型、表征学习或生成。", "reason": "Multi-agent LLM debate safety and opinion-dynamics kernels; no video, multimodal world model, representation learning, or generation contribution.", "personal_relevance_score": 5.0, "research_value_score": 20.0}}

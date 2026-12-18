@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出模糊粒度路由的免源音视频测试时自适应方法，仅微调融合块投影参数。", "reason": "Audio-visual test-time adaptation via entropy/evidential routing; no world model, representation, generation, or audio generation contribution.", "personal_relevance_score": 12.0, "research_value_score": 18.0}}

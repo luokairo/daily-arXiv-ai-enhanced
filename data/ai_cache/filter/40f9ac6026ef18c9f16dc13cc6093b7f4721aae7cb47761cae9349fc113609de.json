@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该工作将预训练基础模型用于MRI质控的少样本检索，未提出新的表征或生成模型贡献。", "reason": "MRI quality-control application using existing pretrained encoders as tools; no representation, world-model, or generation contribution.", "personal_relevance_score": 12.0, "research_value_score": 15.0}}

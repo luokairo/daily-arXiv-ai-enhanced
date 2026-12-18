@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出时间序列世界模型 Miro，用预测协变量作为内部参考修正预测。", "reason": "Time-series covariate forecasting world model; no video/multimodal representation, generation, or unified model contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

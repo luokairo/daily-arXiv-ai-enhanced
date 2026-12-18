@@ -1,0 +1,1 @@
+{"result": {"decision": "relevant", "matched_direction_ids": ["world_model_applications"], "primary_direction_id": "world_model_applications", "brief": "提出动力学驱动的Real2Sim2Real框架，用动作条件4D监督构建可复用仿真资产，并让模型与操作策略协同演化。", "reason": "主要贡献是机器人可变形物体操作策略与Real2Sim2Real仿真建模，属世界模型应用；动作条件4D监督仅为支撑手段。", "personal_relevance_score": 62.0, "research_value_score": 58.0}}

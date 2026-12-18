@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出韵律对比集基准，揭示文本裁判对语音AI评测的系统性偏差。", "reason": "Benchmark for prosody-aware voice AI evaluation; no video/multimodal world model, representation, generation, or audio-video contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}

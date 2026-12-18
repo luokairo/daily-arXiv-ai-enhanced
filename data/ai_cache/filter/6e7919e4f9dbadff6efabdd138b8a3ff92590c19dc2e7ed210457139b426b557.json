@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该文研究基于文本的用户偏好表征与推荐，不涉及视频/多模态世界模型、生成或连续语言建模。", "reason": "Recommender-system preference modeling from reviews and item descriptions; no video, world-model, generative, or continuous-language contribution.", "personal_relevance_score": 8.0, "research_value_score": 30.0}}
