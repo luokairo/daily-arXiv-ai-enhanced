@@ -1,0 +1,1 @@
+{"result": {"decision": "relevant", "matched_direction_ids": ["continuous_language_multimodal"], "primary_direction_id": "continuous_language_multimodal", "brief": "提出 DiffAR：双向编码器并行编码掩码块、因果解码器逐 token 生成，并以去噪与精确下一词监督的双流目标训练，实现扩散语言模型与自回归解码的融合。", "reason": "DiffAR 直接改进扩散语言模型的解码与训练目标，属连续/扩散语言模型方向；未涉及视觉、视频或多模态表征。", "personal_relevance_score": 62.0, "research_value_score": 70.0}}

@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该工作面向儿童课堂视频的面部效价自动编码与验证，属教育/人因应用，未提出通用视觉表征或世界模型方法。", "reason": "Facial affect coding for classroom studies; frozen backbone used as tool, no representation, world-model, or generation contribution.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}

@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出面向LLM评测的条目边际化IRT估计方法，属评测统计方法，与所列方向无直接关联。", "reason": "Statistical IRT estimation for LLM benchmark ranking; no world model, representation, generation, or multimodal contribution.", "personal_relevance_score": 5.0, "research_value_score": 15.0}}

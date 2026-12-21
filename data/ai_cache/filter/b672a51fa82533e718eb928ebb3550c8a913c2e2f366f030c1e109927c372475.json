@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "提出免训练的多视角响应相关性聚合方法，用于属性-对象绑定判别。", "reason": "Training-free CLIP scoring trick for attribute-object binding; no representation, world-model, generation, or unified model contribution.", "personal_relevance_score": 12.0, "research_value_score": 18.0}}

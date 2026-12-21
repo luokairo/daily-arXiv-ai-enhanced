@@ -1,0 +1,1 @@
+{"result": {"decision": "irrelevant", "matched_direction_ids": [], "primary_direction_id": "", "brief": "该工作提出基于LLM智能体的组织干预模拟框架，不涉及视频/多模态世界模型、表征学习或生成建模。", "reason": "LLM agent simulation of organizational AI adoption; no video/multimodal world model, representation learning, or generation contribution.", "personal_relevance_score": 8.0, "research_value_score": 12.0}}
